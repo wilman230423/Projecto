@@ -1,0 +1,217 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+body {
+    background-color: #0b0f1a;
+    color: #a5b4fc;
+    font-family: 'Inter', sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    line-height: 1.5;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 400px; /* Tamaño tipo móvil como tu imagen */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* --- ENCABEZADO --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #a5b4fc; /* Título en morado claro */
+}
+
+.btn-logout {
+    background: none;
+    border: none;
+    color: #6b7280;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+/* --- VISOR DE DOCUMENTO (ZONA DE CARGA) --- */
+.document-viewer {
+    background-color: #161b2c;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 25px;
+    border: 1px solid #1e293b;
+}
+
+.viewer-header {
+    font-size: 11px;
+    color: #94a3b8;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.drop-zone {
+    border: 1px dashed #374151;
+    border-radius: 12px;
+    padding: 40px 10px;
+    text-align: center;
+}
+
+.drop-zone h3 {
+    font-size: 1.2rem;
+    margin: 10px 0 5px 0;
+    color: #a5b4fc; /* Texto principal en morado */
+}
+
+.drop-zone p {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: #a5b4fc; /* Botón color lavanda */
+    color: #1e1b4b;            /* Texto oscuro dentro del botón */
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    background-color: #c7d2fe;
+}
+
+/* --- ASISTENTE DE CHAT --- */
+.chat-section {
+    margin-top: 25px;
+}
+
+.section-title {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.chat-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.message {
+    padding: 12px 15px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    max-width: 85%;
+}
+
+.bot {
+    background-color: #1f2937;
+    color: #cbd5e1; /* Gris azulado para la IA */
+    align-self: flex-start;
+}
+
+.user {
+    background-color: #374151;
+    color: #a5b4fc; /* Morado para el usuario */
+    align-self: flex-end;
+    text-align: right;
+}
+
+.input-container {
+    background-color: #1f2937;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 5px 15px;
+    border: 1px solid #374151;
+}
+
+.input-container input {
+    background: none;
+    border: none;
+    color: #a5b4fc;
+    width: 100%;
+    padding: 10px;
+    outline: none;
+}
+
+.btn-send {
+    background: #374151;
+    color: #a5b4fc;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+/* --- BOTONES DE ACCIÓN --- */
+.action-buttons {
+    margin-top: 25px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-secondary {
+    background-color: #1f2937;
+    color: #a5b4fc;
+    border: 1px solid #374151;
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-export {
+    width: 100%;
+    background-color: #a5b4fc;
+    color: #1e1b4b;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* --- NAVEGACIÓN INFERIOR --- */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    margin-top: 10px;
+    border-top: 1px solid #1f2937;
+}
+
+.nav-item {
+    font-size: 11px;
+    color: #6b7280;
+    text-align: center;
+    cursor: pointer;
+}
+
+.nav-item.active {
+    color: #a5b4fc;
+    font-weight: bold;
+}

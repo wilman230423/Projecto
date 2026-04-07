@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador PDF Inteligente</title>
+
+    <!-- FUENTE INTER (CORRECTA) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- TU CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Encabezado superior -->
+        <header class="main-header">
+            <div class="logo">📖 Analizador PDF Inteligente</div>
+            <button class="btn-logout">Cerrar Sesión</button>
+        </header>
+
+        <!-- Visor de Documento -->
+        <section class="document-viewer">
+            <div class="viewer-header">
+                <span>VISOR DE DOCUMENTO</span>
+                <div class="zoom-controls">− 100% +</div>
+            </div>
+            <div class="drop-zone">
+                <div class="icon-upload">📄</div>
+                <h3>Arrastra tu PDF aquí</h3>
+                <p>O selecciona un archivo desde tu dispositivo</p>
+                <button class="btn-primary">Subir Archivo</button>
+            </div>
+        </section>
+
+        <!-- Asistente de Análisis (Chat) -->
+        <section class="chat-section">
+            <div class="section-title">● ASISTENTE DE ANÁLISIS</div>
+            
+            <div class="chat-box">
+                <div class="message bot">Hola. Soy tu asistente de IA. Sube un documento...</div>
+                <div class="message user">¿Puedes analizar estados financieros?</div>
+                <div class="message bot">Absolutamente. Puedo identificar balances...</div>
+            </div>
+
+            <div class="input-container">
+                <input type="text" placeholder="Escribe tu pregunta aquí...">
+                <button class="btn-send">➤</button>
+            </div>
+        </section>
+
+        <!-- Botones de Acción Inferiores -->
+        <footer class="action-buttons">
+            <div class="row">
+                <button class="btn-secondary">📄 Resumir Documento</button>
+                <button class="btn-secondary">🗄️ Extraer Datos</button>
+            </div>
+            <button class="btn-export">📥 Exportar a Word</button>
+        </footer>
+
+        <!-- Menú de navegación inferior -->
+        <nav class="bottom-nav">
+            <div class="nav-item active">📊 Analizar</div>
+            <div class="nav-item">💬 Chat</div>
+            <div class="nav-item">📤 Exportar</div>
+        </nav>
+    </div>
+</body>
+</html>
+
+
